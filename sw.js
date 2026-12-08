@@ -1,5 +1,5 @@
 // Service worker: działa offline. Pliki główne – najpierw sieć (żeby aktualizacje wchodziły), obrazki – najpierw cache.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const CORE = ['./', './index.html', './pytania.js', './slownik.js', './manifest.json', './icon-192.png', './icon-512.png'];
 const CACHE = 'rolnik-' + VERSION;
 
